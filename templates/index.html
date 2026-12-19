@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emotion Detector</title>
+  <style>
+    body { font-family: Verdana, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+    input { width: 100%; box-sizing: border-box; padding: .6rem; }
+    button { margin-top: .75rem; padding: .6rem 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Emotion Detector</h1>
+  <label for="textToAnalyze">Text to analyze</label>
+  <input type="text" id="textToAnalyze">
+  <button type="button" onclick="runAnalysis()">Run emotion analysis</button>
+  <h2>Result</h2>
+  <p id="system_response" aria-live="polite"></p>
+  <script src="{{ url_for('static', filename='mywebscript.js') }}"></script>
+</body>
+</html>
