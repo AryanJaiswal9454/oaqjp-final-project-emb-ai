@@ -1,9 +1,3 @@
-# Final Project - Emotion Detector
+# Final project
 
-AI-based web application that detects emotions in text using the Watson NLP library and Flask.
-
-## Run (in the Skills Network lab)
-    pip install requests flask pylint
-    python3 server.py        # open port 5000
-    python3 test_emotion_detection.py
-    pylint server.py
+Emotion Detector: an AI web application that detects emotions in text using Watson NLP and Flask.
